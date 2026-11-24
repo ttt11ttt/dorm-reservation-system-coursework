@@ -2,9 +2,11 @@
 
 系统分析与设计课程项目。实现使用「和安口腔」作为演示品牌。
 
-## 课程验收入口
+## 课程报告
 
-### 网页管理后台
+[查看系统分析与设计报告（PDF）](系统分析报告.pdf)
+
+## 网页后台体验
 
 [打开和安口腔管理后台](https://dental.know11know.top/)
 
@@ -16,9 +18,9 @@
 | 牙医 | `dental_dentist` | `123456` | 本人接诊和复诊 |
 | 财务 | `fixture_finance` | `123456` | 天河店费用和经营报表 |
 
-这些账号供课程验收使用，办理流程时请使用虚构资料。[角色权限说明](STAFF-ROLES.md) · [门店目录接口示例](https://api.know11know.top/api/v1/catalog/clinics)
+这些账号供课程验收使用，办理流程时请使用虚构资料。[角色权限说明](docs/角色权限说明.md)
 
-### 微信小程序「牙牙课程演示」
+## 微信小程序体验
 
 请用微信扫描下方体验码申请体验。
 
@@ -30,14 +32,17 @@
 
 等待开通体验权限时，可以先查看[小程序首页](demo/miniprogram-home.png)、[门店选择](demo/miniprogram-clinics.png)和[预约确认](demo/miniprogram-booking.png)截图。
 
-## 项目文件
+## 源码与数据库
 
+| 目录 | 内容 |
+| --- | --- |
+| [admin-web](admin-web) | 网页管理后台源码，Vue 3 / TypeScript / Vite |
+| [backend](backend) | Java 服务端源码及测试，Spring Boot |
+| [database](database) | MySQL 表结构、演示初始化数据、查询及迁移脚本 |
+| [miniprogram](miniprogram) | 微信小程序患者端源码 |
 
-- [系统分析报告（PDF）](系统分析报告.pdf)
-- [网页管理后台](admin-web) · Vue 3 / Vite
-- [服务端](backend) · Spring Boot / MySQL
-- [微信小程序](miniprogram)
-- [数据库结构与演示数据](database)
-- [部署配置](deploy)
+## 补充资料
 
-2026-11-13 版本包含预约、排班、接诊、结算、复诊、经营统计和站内提醒。
+- [角色权限说明](docs/角色权限说明.md)
+- [界面截图与体验码](demo)
+- [部署配置](deploy)及[角色权限部署说明](deploy/角色权限部署说明.md)
